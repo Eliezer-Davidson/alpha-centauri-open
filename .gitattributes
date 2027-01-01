@@ -1,0 +1,7 @@
+# LF everywhere: Git Bash cannot run a .sh with CRLF line endings, and the
+# files in docs/evidence/ are compared byte for byte.
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.png binary
+*.gif binary

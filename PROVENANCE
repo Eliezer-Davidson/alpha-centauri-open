@@ -1,0 +1,37 @@
+Alpha Centauri, open copy
+=========================
+
+Author:    Eliezer Davidson (https://github.com/Eliezer-Davidson)
+Original:  https://github.com/Eliezer-Davidson/alpha-centauri
+Copied:    2027-01-01, from commit 1eac394 of 2026-10-18
+
+This is a cleaned copy of the original project, by the same author. It has its
+own git history, which starts with this copy, so the files that were left out
+are not in it.
+
+Left out
+  - A variant of another manufacturer's robot kit: its parts, print files,
+    dimensions and design notes.
+  - Slicer presets, because part of them came from an AGPL-3.0 project.
+  - A separate arm study, which the robot does not need.
+  - Pictures of those things, and one that showed a servo maker's CAD model.
+
+Changed
+  - The licence is MIT. The original grants no licence.
+  - The credit for the leg kinematics is corrected, and the full notice it
+    requires is included: see THIRD_PARTY_NOTICES.md and licenses/.
+  - The scripts and the instructions work on Windows as well as on Linux.
+  - README.md, BUILD.md and docs/EVIDENCE.md are updated to match.
+  - Eight pictures in docs/evidence/ and two in docs/media/ are redrawn. The
+    old ones showed older parts, and some of them the same servo model.
+
+Not changed
+  - The robot's geometry, its constants and the simulation logic.
+  - The other 30 files in docs/evidence/, byte for byte. Among them are the
+    simulation results, recorded on Linux on 2026-09-23.
+
+docs/evidence/provenance.json records the constants and the 20 part files of
+the simulation model. It was saved two and a half minutes after the model that
+gave the saved results, and that model lacked six small chassis keys, 4.4 g in
+all. The whole chain was run again on Windows 11 for this copy.
+docs/EVIDENCE.md says what matched, what moved, and why.
